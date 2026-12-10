@@ -24,6 +24,7 @@ import shutil
 import subprocess
 import sys
 
+sfdsf
 
 _DEFAULT_CUDA_COMPUTE_CAPABILITIES = '3.5,7.0'
 
